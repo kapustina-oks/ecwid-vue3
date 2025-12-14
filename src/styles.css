@@ -1,0 +1,40 @@
+@import "primeicons/primeicons.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+/* PrimeVue + Tailwind can coexist; keep Prime spacing consistent */
+.p-button {
+  border-radius: 0.75rem;
+}
+
+.ec-surface {
+  @apply rounded-2xl border border-slate-200 bg-white/90 shadow-sm backdrop-blur;
+}
+
+.ec-title {
+  @apply text-2xl font-semibold tracking-tight text-slate-900;
+}
+
+.ec-subtitle {
+  @apply mt-1 text-sm text-slate-600;
+}
+
+
+.ec-spinner {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  border: 3px solid rgba(16, 185, 129, 0.25);
+  border-top-color: rgba(16, 185, 129, 0.95);
+  animation: ec-spin 0.8s linear infinite;
+}
+
+@keyframes ec-spin {
+  to { transform: rotate(360deg); }
+}
